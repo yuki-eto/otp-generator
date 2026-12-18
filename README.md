@@ -20,6 +20,8 @@ swift test         # テスト
 scripts/build-app.sh   # build/OTP Generator.app を生成（ad-hoc 署名）
 ```
 
+アイコンは `scripts/make-icon.swift` で描画している（`swift scripts/make-icon.swift icns midnight Resources/AppIcon.icns` で再生成、`sheet <out.png>` で全案のプレビュー）。
+
 ## データ保存場所
 
 暗号化した vault ファイルに保存する。既定は
